@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portofolio | Raihan Fauzan Adim</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <nav>
+        <h1>Portofolio Raihan</h1>
+        <ul>
+            <li><a href="#home">Beranda</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#about">Tentang Saya</a></li>
+            <li><a href="#contact">Kontak</a></li>
+        </ul>
+    </nav>
+    <section id="home" class="hero">
+        <h2>Halo, <span>Saya Raihan Fauzan Adim</span></h2>
+        <p>Atlet | Mahasiswa | </p>
+        <button onclick="scrollToContact()">Hubungi Saya</button>
+    </section>
+
+    <section id="about" class="section">
+        <h2>Tentang saya</h2>
+        <p>Saya adalah seorang mahasiswa manajemen semester 4 dan seorang atlet pencak silat.</p>
+    </section>
+
+    <section id="projects" class="section">
+        <h2>Projects</h2>
+        <!-- <p>Beberapa project yang telah saya kerjakan.</p> -->
+
+        <div class="project-list">
+            <div class="card">
+                <h3>Project 1</h3>
+                <p></p>
+            </div>
+
+            <div class="card">
+                <h3>Project 2</h3>
+                <p></p>
+            </div>
+
+            <div class="card">
+                <h3>Project 3</h3>
+                <p></p>
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="section">
+        <h2>Kontak Saya</h2>
+
+        <form id="contactForm">
+            <input type="text" placeholder="Masukan Nama" required />
+            <input type="email" placeholder="Masukan Email" required />
+            <textarea placeholder="Tulis Pesan Anda" required></textarea>
+            <button type="submit">Kirim</button>
+        </form>
+
+        <p id="message" class="message"></p>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 RaihanFauzanAdim. All right reserved.</p>
+    </footer>
+
+
+</body>
+<script src="./script.js"></script>
+
+</html>
